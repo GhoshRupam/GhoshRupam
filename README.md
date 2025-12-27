@@ -21,7 +21,7 @@
 
 - 💬 Ask me about **DSA, Servicenow Development**
 
-- 📫 How to reach me **engg.rupam@gmail.com**
+- 📫 How to reach me **developer.rupam.com@gmail.com**
 
 - 📄 Know about my experiences <a href="https://rupamghosh.netlify.app" target="_blank"> Portfolio </a>
 
