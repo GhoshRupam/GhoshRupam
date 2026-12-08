@@ -13,7 +13,7 @@
     <img src="https://github.com/GhoshRupam/GhoshRupam/blob/main/icons8-youtube.svg" width="35" alt="YouTube"/>
   </a>
 </p>
-
+&nbsp;&nbsp;&nbsp;&nbsp;
 <img align="right"
      alt="Programmer Coding Animation"
      width="260"
