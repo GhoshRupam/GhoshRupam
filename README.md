@@ -2,9 +2,19 @@
 
 ### ServiceNow Developer | Enterprise Automation | ITSM & IT Asset Management | AI Enthusiast
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/grupam](https://www.linkedin.com/in/grupam)" target="\_blank">     \<img src="[https://github.com/GhoshRupam/GhoshRupam/blob/main/Linkedin.svg](https://github.com/GhoshRupam/GhoshRupam/blob/main/Linkedin.svg)" width="30" alt="LinkedIn"/>   \</a>\&nbsp;\&nbsp;   \<a href="[https://www.instagram.com/rupam1.0](https://www.instagram.com/rupam1.0)" target="\_blank">     \<img src="[https://github.com/GhoshRupam/GhoshRupam/blob/main/Instagram.svg](https://github.com/GhoshRupam/GhoshRupam/blob/main/Instagram.svg)" width="30" alt="Instagram"/>   \</a>\&nbsp;\&nbsp;   \<a href="[https://www.youtube.com/channel/UCVz_lDISBaYDUJwm8ze5R1g](https://www.youtube.com/channel/UCVz_lDISBaYDUJwm8ze5R1g)" target="\_blank">     \<img src="[https://github.com/GhoshRupam/GhoshRupam/blob/main/icons8-youtube.svg](https://github.com/GhoshRupam/GhoshRupam/blob/main/icons8-youtube.svg)" width="35" alt="YouTube"/>   \</a> \</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/grupam" target="_blank">
+    <img src="https://github.com/GhoshRupam/GhoshRupam/blob/main/Linkedin.svg" width="30" alt="LinkedIn"/>
+  </a>&nbsp;&nbsp;
+  <a href="https://www.instagram.com/rupam1.0" target="_blank">
+    <img src="https://github.com/GhoshRupam/GhoshRupam/blob/main/Instagram.svg" width="30" alt="Instagram"/>
+  </a>&nbsp;&nbsp;
+  <a href="https://www.youtube.com/channel/UCVz_lDISBaYDUJwm8ze5R1g" target="_blank">
+    <img src="https://github.com/GhoshRupam/GhoshRupam/blob/main/icons8-youtube.svg" width="35" alt="YouTube"/>
+  </a>
+</p>
 
-\<img align="right" alt="Coding" height="200" width="300" src="[https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif](https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif)"/>
+<img align="right" alt="Coding" height="200" width="300" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"/>
 
 ## 👨‍💻 About Me
 
@@ -18,8 +28,10 @@ I'm a ServiceNow Developer passionate about building enterprise solutions, autom
 - 🏗️ Building a developer portfolio with hands-on ServiceNow applications.
 
 🌐 **Portfolio:** [Visit my portfolio](https://rupamghosh.netlify.app)
+
 🔗 **Other profiles:** [Linktree](https://linktr.ee/rupam_ghosh)
-📫 **Email:** [developer.rupam.com@gmail.com](mailto\:developer.rupam.com@gmail.com)
+
+📫 **Email:** [developer.rupam.com@gmail.com](mailto:developer.rupam.com@gmail.com)
 
 ---
 
@@ -27,7 +39,12 @@ I'm a ServiceNow Developer passionate about building enterprise solutions, autom
 
 ### ServiceNow Platform
 
-\<p align="left">   \<img src="[https://img.shields.io/badge/ServiceNow-Platform-00A86B?style=for-the-badge&logo=servicenow&logoColor=white](https://img.shields.io/badge/ServiceNow-Platform-00A86B?style=for-the-badge\&logo=servicenow\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/ITSM-Management-blue?style=for-the-badge](https://img.shields.io/badge/ITSM-Management-blue?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/HAM-Asset%20Management-orange?style=for-the-badge](https://img.shields.io/badge/HAM-Asset%20Management-orange?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/CMDB-Configuration-purple?style=for-the-badge](https://img.shields.io/badge/CMDB-Configuration-purple?style=for-the-badge)"/> \</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/ServiceNow-Platform-00A86B?style=for-the-badge&logo=servicenow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ITSM-Management-blue?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/HAM-Asset%20Management-orange?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/CMDB-Configuration-purple?style=for-the-badge"/>
+</p>
 
 - IT Service Management (ITSM)
 - Hardware Asset Management (HAM)
@@ -42,15 +59,15 @@ I'm a ServiceNow Developer passionate about building enterprise solutions, autom
 
 ### Development & Scripting
 
-\<p align="left">
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg)" width="40" alt="JavaScript"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg)" width="40" alt="Python"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg)" width="40" alt="HTML5"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg)" width="40" alt="CSS3"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg)" width="40" alt="Git"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg)" width="40" alt="GitHub"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg)" width="40" alt="VS Code"/>
-\</p>
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" alt="JavaScript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" alt="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" alt="HTML5"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" alt="CSS3"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" alt="Git"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" alt="GitHub"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" alt="VS Code"/>
+</p>
 
 - JavaScript and Glide API
 - GlideRecord and GlideAggregate
@@ -105,7 +122,10 @@ I believe in learning by building. I'm working on a collection of practical Serv
 
 ## 📊 GitHub Overview
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=GhoshRupam&show_icons=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=GhoshRupam\&show_icons=true\&theme=transparent\&hide_border=true)" height="165" alt="GitHub Stats"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=GhoshRupam&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=GhoshRupam\&layout=compact\&theme=transparent\&hide_border=true)" height="165" alt="Top Languages"/> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=GhoshRupam&show_icons=true&theme=transparent&hide_border=true" height="165" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GhoshRupam&layout=compact&theme=transparent&hide_border=true" height="165" alt="Top Languages"/>
+</p>
 
 ---
 
@@ -113,11 +133,11 @@ I believe in learning by building. I'm working on a collection of practical Serv
 
 I'm always interested in connecting with fellow developers, ServiceNow professionals, and people passionate about technology and automation.
 
-\<p align="left">
-&#x20; \<a href="[https://www.linkedin.com/in/grupam](https://www.linkedin.com/in/grupam)">LinkedIn\</a> •
-&#x20; \<a href="[https://www.instagram.com/rupam1.0](https://www.instagram.com/rupam1.0)">Instagram\</a> •
-&#x20; \<a href="[https://www.youtube.com/channel/UCVz_lDISBaYDUJwm8ze5R1g](https://www.youtube.com/channel/UCVz_lDISBaYDUJwm8ze5R1g)">YouTube\</a> •
-&#x20; \<a href="[https://linktr.ee/rupam_ghosh](https://linktr.ee/rupam_ghosh)">Linktree\</a>
-\</p>
+<p align="left">
+  <a href="https://www.linkedin.com/in/grupam">LinkedIn</a> •
+  <a href="https://www.instagram.com/rupam1.0">Instagram</a> •
+  <a href="https://www.youtube.com/channel/UCVz_lDISBaYDUJwm8ze5R1g">YouTube</a> •
+  <a href="https://linktr.ee/rupam_ghosh">Linktree</a>
+</p>
 
 **Thanks for visiting my profile! Happy Coding! 🚀**
