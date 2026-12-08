@@ -12,10 +12,6 @@ I'm a ServiceNow Developer passionate about building enterprise solutions, autom
 - 🤖 Exploring AI-powered development, Agentic AI, and ServiceNow Now Assist.
 - 📚 Continuously learning and building practical ServiceNow projects.
 
-🌐 **Portfolio:** [Visit my portfolio](https://rupamghosh.netlify.app)
-
-🔗 **Other profiles:** [Linktree](https://linktr.ee/rupam_ghosh)
-
 📫 **Email:** [developer.rupam.com@gmail.com](mailto:developer.rupam.com@gmail.com)
 
 ---
