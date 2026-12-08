@@ -79,8 +79,7 @@ I'm a ServiceNow Developer passionate about building enterprise solutions, autom
 I'm always interested in connecting with fellow developers, ServiceNow professionals, and people passionate about technology and automation.
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/grupam">LinkedIn</a> •
-  <a href="https://www.instagram.com/rupam1.0">Instagram</a> •
+  <a href="https://www.linkedin.com/in/grupam">LinkedIn</a>
 </p>
 
 **Thanks for visiting my profile! Happy Coding! 🚀**
