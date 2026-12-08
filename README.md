@@ -1,6 +1,6 @@
 # Hey there, I'm Rupam Ghosh! 👋
 
-### ServiceNow Developer | Enterprise Automation | ITSM & IT Asset Management | AI Enthusiast
+### ServiceNow Developer | Enterprise Automation | AI Enthusiast
 
 <p align="center">
   <a href="https://www.linkedin.com/in/grupam" target="_blank">
@@ -25,7 +25,6 @@ I'm a ServiceNow Developer passionate about building enterprise solutions, autom
 - 🛠️ Experienced in ServiceNow application development, ITSM, ITAM, CMDB, integrations, and workflow automation.
 - 🤖 Exploring AI-powered development, Agentic AI, and ServiceNow Now Assist.
 - 📚 Continuously learning and building practical ServiceNow projects.
-- 🏗️ Building a developer portfolio with hands-on ServiceNow applications.
 
 🌐 **Portfolio:** [Visit my portfolio](https://rupamghosh.netlify.app)
 
@@ -58,16 +57,6 @@ I'm a ServiceNow Developer passionate about building enterprise solutions, autom
 - REST API Integrations
 
 ### Development & Scripting
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" alt="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" alt="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" alt="HTML5"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" alt="CSS3"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" alt="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" alt="GitHub"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" alt="VS Code"/>
-</p>
 
 - JavaScript and Glide API
 - GlideRecord and GlideAggregate
@@ -102,32 +91,6 @@ I'm a ServiceNow Developer passionate about building enterprise solutions, autom
 - Service Portal
 - Configure the CMDB
 
----
-
-## 🚀 Featured Projects
-
-I believe in learning by building. I'm working on a collection of practical ServiceNow applications to demonstrate platform capabilities, development skills, and real-world business solutions.
-
-**My focus areas:**
-
-- Enterprise Service Management
-- Hardware Asset Lifecycle Automation
-- IT Operations and CMDB
-- Workflow and Process Automation
-- AI-powered Enterprise Solutions
-
-📌 Explore my repositories: [GitHub Projects](https://github.com/GhoshRupam?tab=repositories)
-
----
-
-## 📊 GitHub Overview
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GhoshRupam&show_icons=true&theme=transparent&hide_border=true" height="165" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GhoshRupam&layout=compact&theme=transparent&hide_border=true" height="165" alt="Top Languages"/>
-</p>
-
----
 
 ## 🤝 Let's Connect
 
@@ -136,8 +99,6 @@ I'm always interested in connecting with fellow developers, ServiceNow professio
 <p align="left">
   <a href="https://www.linkedin.com/in/grupam">LinkedIn</a> •
   <a href="https://www.instagram.com/rupam1.0">Instagram</a> •
-  <a href="https://www.youtube.com/channel/UCVz_lDISBaYDUJwm8ze5R1g">YouTube</a> •
-  <a href="https://linktr.ee/rupam_ghosh">Linktree</a>
 </p>
 
 **Thanks for visiting my profile! Happy Coding! 🚀**
