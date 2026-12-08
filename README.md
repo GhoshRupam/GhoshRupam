@@ -2,6 +2,12 @@
 
 ### ServiceNow Developer | Enterprise Automation | AI Enthusiast
 
+<img align="right"
+     alt="Programmer Coding Animation"
+     width="260"
+     height="180"
+     src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"/>
+
 <p align="center">
   <a href="https://www.linkedin.com/in/grupam" target="_blank">
     <img src="https://github.com/GhoshRupam/GhoshRupam/blob/main/Linkedin.svg" width="30" alt="LinkedIn"/>
@@ -13,13 +19,6 @@
     <img src="https://github.com/GhoshRupam/GhoshRupam/blob/main/icons8-youtube.svg" width="35" alt="YouTube"/>
   </a>
 </p>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img align="right"
-     alt="Programmer Coding Animation"
-     width="260"
-     height="180"
-     src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"/>
-
 ## 👨‍💻 About Me
 
 I'm a ServiceNow Developer passionate about building enterprise solutions, automating business processes, and solving real-world IT challenges.
