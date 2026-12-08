@@ -14,7 +14,11 @@
   </a>
 </p>
 
-<img align="right" alt="Coding" height="200" width="300" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"/>
+<img align="right"
+     alt="Programmer Coding Animation"
+     width="260"
+     height="180"
+     src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"/>
 
 ## 👨‍💻 About Me
 
