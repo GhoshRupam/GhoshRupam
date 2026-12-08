@@ -2,12 +2,6 @@
 
 ### ServiceNow Developer | Enterprise Automation | AI Enthusiast
 
-<img align="right"
-     alt="Programmer Coding Animation"
-     width="260"
-     height="180"
-     src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"/>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/grupam" target="_blank">
     <img src="https://github.com/GhoshRupam/GhoshRupam/blob/main/Linkedin.svg" width="30" alt="LinkedIn"/>
