@@ -2,18 +2,6 @@
 
 ### ServiceNow Developer | Enterprise Automation | AI Enthusiast
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/grupam" target="_blank">
-    <img src="https://github.com/GhoshRupam/GhoshRupam/blob/main/Linkedin.svg" width="30" alt="LinkedIn"/>
-  </a>&nbsp;&nbsp;
-  <a href="https://www.instagram.com/rupam1.0" target="_blank">
-    <img src="https://github.com/GhoshRupam/GhoshRupam/blob/main/Instagram.svg" width="30" alt="Instagram"/>
-  </a>&nbsp;&nbsp;
-  <a href="https://www.youtube.com/channel/UCVz_lDISBaYDUJwm8ze5R1g" target="_blank">
-    <img src="https://github.com/GhoshRupam/GhoshRupam/blob/main/icons8-youtube.svg" width="35" alt="YouTube"/>
-  </a>
-</p>
-
 ## 👨‍💻 About Me
 
 I'm a ServiceNow Developer passionate about building enterprise solutions, automating business processes, and solving real-world IT challenges.
